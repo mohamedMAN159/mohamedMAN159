@@ -1,146 +1,170 @@
-<h1 align="center">
-Hi 👋, I'm Mohamed Abdo
-</h1>
+<div align="center">
 
-<h3 align="center">
-AI for Telecom Engineer • RF Intelligence • Graph Neural Networks • Geospatial AI
-</h3>
+# Mohamed Abdo
 
-<p align="center">
-Building the next generation of intelligent wireless networks through Artificial Intelligence.
-</p>
+### AI for Telecom Engineer | RF Intelligence | Graph Neural Networks | Geospatial AI
 
----
-
-<img align="right" width="380" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif"/>
-
-## 🚀 About Me
-
-I'm an **AI for Telecom Engineer** currently working as an **MSO Engineer at Systel Telecom**, contributing to Motorola DIMETRA IP TETRA critical communication networks.
-
-My passion is combining **Artificial Intelligence**, **RF Engineering**, and **Geospatial Machine Learning** to build intelligent wireless systems capable of predicting, analyzing, and optimizing network performance.
-
-Currently, I'm leading the development of an **AI-powered RF Coverage Prediction Platform** that replaces traditional drive testing using Machine Learning and Graph Neural Networks.
-
----
-
-## 🌍 Connect with Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=900&lines=AI+for+Telecommunications;Graph+Neural+Networks+Engineer;RF+Coverage+Prediction;Critical+Communication+Networks;Python+%7C+FastAPI+%7C+Geospatial+AI" />
 
 <p>
+
 <a href="mailto:mohammedabdo7531@gmail.com">
-<img src="https://img.shields.io/badge/Email-mohammedabdo7531@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/mohammed-abdo7531/">
-<img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Abdo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/mohamed-abdo-24b078319">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/MohamedMAN159">
-<img src="https://img.shields.io/badge/GitHub-MohamedMAN159-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
 </p>
 
+</div>
+
 ---
 
-# 🛰 Current Focus
+# About Me
+
+I'm an **AI for Telecom Engineer** passionate about transforming wireless communication networks using Artificial Intelligence.
+
+Currently working as an **MSO Engineer** supporting **Motorola DIMETRA IP TETRA** critical communication systems while leading the development of intelligent RF prediction platforms powered by Machine Learning and Graph Neural Networks.
+
+I enjoy solving real-world RF engineering problems by combining telecommunications, geospatial data, and modern AI.
+
+---
+
+# Current Research & Interests
 
 - AI for Telecom
-- RF Coverage Prediction
+- RF Intelligence
+- Wireless Signal Prediction
 - Graph Neural Networks
-- Wireless Signal Intelligence
-- Critical Communication Networks
-- Geospatial AI
-- Digital Twin for Wireless Networks
-- MLOps
-- FastAPI Deployment
+- Geospatial Machine Learning
+- Digital Twin Networks
+- AI Native Networks
+- Mission Critical Communications
+- Network Automation
 
 ---
 
-# ⚡ A Few Quick Facts
+# Featured Project
 
-- 🔭 Currently building an **AI-powered TETRA RF Coverage Prediction Platform**.
-- 📡 Working on Motorola **DIMETRA IP TETRA** mission-critical communication networks.
-- 🤖 Passionate about applying AI to real-world RF engineering problems.
-- 🌍 Interested in AI-native 5G/6G Networks.
-- 🧠 Learning Multi-Agent AI Systems and Telecom Digital Twins.
-- 💬 Ask me about **Machine Learning, RF Engineering, TETRA, Python, FastAPI, GNNs, and Geospatial AI.**
-- 📫 Reach me at **mohammedabdo7531@gmail.com**
+## AI-Powered TETRA RF Coverage Prediction
 
----
+End-to-end intelligent platform for predicting RF coverage without relying entirely on traditional drive testing.
 
-# 🚀 Featured Projects
+### Pipeline
 
-## 🛰 AI-Powered TETRA Coverage Prediction
+```
+Drive Test Data
+        │
+        ▼
+Feature Engineering
+        │
+        ▼
+Physics RF Model
+        │
+        ▼
+LightGBM
+        │
+        ▼
+Graph Neural Network
+        │
+        ▼
+Coverage Prediction
+        │
+        ▼
+Interactive RF Heatmap
+```
 
-An end-to-end AI platform for predicting wireless signal coverage without relying entirely on traditional drive testing.
+### Features
 
-### Tech
-
-- Graph Neural Networks
+- Graph Neural Networks (GATv2)
+- Physics-informed AI
 - LightGBM
-- FastAPI
-- Leaflet.js
-- WebSocket
-- H3 Spatial Index
+- H3 Spatial Indexing
 - Kriging
-- GPS Analytics
+- FastAPI
+- WebSocket
+- Leaflet Maps
+- Live RF Visualization
 
 ---
 
-## 📊 Telecom AI Platform
+# Other Projects
 
-✔ RF Coverage Maps
+### Smart Bag Counter
 
-✔ Live Prediction
-
-✔ Signal Analytics
-
-✔ Network Visualization
-
-✔ Geospatial Machine Learning
-
-✔ Real-time APIs
+Industrial computer vision system using YOLO deployed on Raspberry Pi.
 
 ---
 
-## 🎒 Smart Bag Counter
+### AI Advertisement Generator
 
-YOLO-powered Edge AI system deployed on Raspberry Pi for industrial object counting.
-
----
-
-## 🎨 AI Advertisement Generator
-
-LangGraph + RAG + FLUX + LLM Agents.
+RAG + LangGraph + Gemini + FLUX + ChromaDB.
 
 ---
 
-# 🛠 Languages & Tools
+### Fashion Image Generation
 
-<p align="left">
+Stable Diffusion • LoRA • FLUX • FastAPI.
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="42"/>
+---
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="42"/>
+# Tech Stack
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="42"/>
+### Artificial Intelligence
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="42"/>
+<p>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="42"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="42"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="42"/>
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="42"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv"/>
 
 </p>
 
+### Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=fastapi,docker,git,linux"/>
+
+</p>
+
+### Telecom & RF
+
+- Motorola DIMETRA IP TETRA
+- MOTOTRBO (DMR)
+- RF Planning
+- RF Optimization
+- Drive Test Analytics
+- Spectrum Analysis
+- Indoor Coverage
+- BDA Systems
+
+### Geospatial
+
+- H3
+- OpenStreetMap
+- GPS Analytics
+- Kriging
+- Leaflet.js
+
 ---
 
-# 📈 GitHub Stats
+# Currently Learning
+
+- Open RAN
+- AI Native 6G
+- Multi-Agent AI
+- Reinforcement Learning
+- Network Digital Twins
+- LLM Agents for Telecom
+
+---
+
+# GitHub Analytics
 
 <p align="center">
 
@@ -150,8 +174,6 @@ LangGraph + RAG + FLUX + LLM Agents.
 
 </p>
 
----
-
 <p align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohamedMAN159&theme=tokyonight"/>
@@ -160,14 +182,56 @@ LangGraph + RAG + FLUX + LLM Agents.
 
 ---
 
-# 🎯 2026 Goals
+# GitHub Trophies
 
-- 🚀 Build production-grade AI solutions for telecom operators.
-- 📡 Advance AI-driven RF Planning and Optimization.
-- 🌍 Contribute to AI for Wireless Communications.
-- 📚 Publish open-source Telecom AI projects.
-- 🤝 Collaborate with researchers and engineers shaping AI-native networks.
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=MohamedMAN159&theme=tokyonight&row=1&column=7"/>
+
+</p>
 
 ---
 
-> **"The future of telecommunications will be driven by intelligent algorithms, not only stronger signals."**
+# Visitor Counter
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=MohamedMAN159&label=Profile%20Views&color=0e75b6&style=flat"/>
+
+</p>
+
+---
+
+# 2026 Goals
+
+- Build production-grade AI products for telecom operators.
+- Advance Graph Neural Networks for RF prediction.
+- Contribute to AI for Wireless Communications.
+- Publish open-source Telecom AI frameworks.
+- Build scalable Digital Twin solutions for wireless networks.
+
+---
+
+# Let's Connect
+
+📧 **Email**
+
+**mohammedabdo7531@gmail.com**
+
+💼 **LinkedIn**
+
+**https://www.linkedin.com/in/mohamed-abdo-24b078319**
+
+🐙 **GitHub**
+
+**https://github.com/MohamedMAN159**
+
+---
+
+<div align="center">
+
+## "The future of telecommunications will be defined by intelligent algorithms."
+
+⭐ If you find my work interesting, consider following my projects.
+
+</div>
