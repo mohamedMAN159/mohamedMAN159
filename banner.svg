@@ -1,0 +1,84 @@
+<svg viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f1123"/>
+      <stop offset="50%" stop-color="#1a1b3a"/>
+      <stop offset="100%" stop-color="#2a2550"/>
+    </linearGradient>
+    <radialGradient id="nodeGrad" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#c0caf5"/>
+      <stop offset="55%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </radialGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#3b4261" opacity="0.35"/>
+    </pattern>
+    <linearGradient id="edgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="260" rx="14" fill="url(#bgGrad)"/>
+  <rect width="900" height="260" rx="14" fill="url(#dots)"/>
+
+  <!-- GNN graph (left) -->
+  <g stroke="url(#edgeGrad)" stroke-width="1.2" fill="none">
+    <line x1="90" y1="70" x2="230" y2="50"/>
+    <line x1="90" y1="70" x2="230" y2="130"/>
+    <line x1="90" y1="70" x2="230" y2="210"/>
+    <line x1="90" y1="130" x2="230" y2="50"/>
+    <line x1="90" y1="130" x2="230" y2="130"/>
+    <line x1="90" y1="130" x2="230" y2="210"/>
+    <line x1="90" y1="190" x2="230" y2="50"/>
+    <line x1="90" y1="190" x2="230" y2="130"/>
+    <line x1="90" y1="190" x2="230" y2="210"/>
+
+    <line x1="230" y1="50" x2="370" y2="70"/>
+    <line x1="230" y1="50" x2="370" y2="130"/>
+    <line x1="230" y1="130" x2="370" y2="70"/>
+    <line x1="230" y1="130" x2="370" y2="130"/>
+    <line x1="230" y1="130" x2="370" y2="190"/>
+    <line x1="230" y1="210" x2="370" y2="130"/>
+    <line x1="230" y1="210" x2="370" y2="190"/>
+  </g>
+
+  <g>
+    <circle cx="90" cy="70" r="7" fill="url(#nodeGrad)"/>
+    <circle cx="90" cy="130" r="7" fill="url(#nodeGrad)"/>
+    <circle cx="90" cy="190" r="7" fill="url(#nodeGrad)"/>
+    <circle cx="230" cy="50" r="7" fill="url(#nodeGrad)"/>
+    <circle cx="230" cy="130" r="7" fill="url(#nodeGrad)"/>
+    <circle cx="230" cy="210" r="7" fill="url(#nodeGrad)"/>
+    <circle cx="370" cy="70" r="7" fill="url(#nodeGrad)"/>
+    <circle cx="370" cy="130" r="7" fill="url(#nodeGrad)"/>
+    <circle cx="370" cy="190" r="7" fill="url(#nodeGrad)"/>
+  </g>
+
+  <text x="230" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="2" fill="#7aa2f7">GRAPH NEURAL NETWORK</text>
+
+  <!-- Divider -->
+  <line x1="470" y1="30" x2="470" y2="230" stroke="#3b4261" stroke-width="1" opacity="0.5"/>
+
+  <!-- RF Tower (right) -->
+  <g stroke="#c0caf5" stroke-width="1.6" fill="none" opacity="0.9">
+    <line x1="650" y1="45" x2="612" y2="225"/>
+    <line x1="650" y1="45" x2="688" y2="225"/>
+    <line x1="622" y1="140" x2="678" y2="140"/>
+    <line x1="617" y1="180" x2="683" y2="180"/>
+    <line x1="627" y1="100" x2="673" y2="100"/>
+  </g>
+  <circle cx="650" cy="45" r="4" fill="#c0caf5"/>
+
+  <!-- Signal waves -->
+  <g fill="none" stroke="#7dcfff">
+    <circle cx="650" cy="45" r="22" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="3 5"/>
+    <circle cx="650" cy="45" r="42" stroke-opacity="0.38" stroke-width="1.6" stroke-dasharray="3 6"/>
+    <circle cx="650" cy="45" r="62" stroke-opacity="0.22" stroke-width="1.6" stroke-dasharray="3 7"/>
+  </g>
+
+  <text x="650" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="2" fill="#7dcfff">TETRA · RF SIGNAL</text>
+
+  <!-- Title -->
+  <text x="450" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="#c0caf5">AI for Telecom &#8212; Graph Neural Networks for RF Intelligence</text>
+</svg>
