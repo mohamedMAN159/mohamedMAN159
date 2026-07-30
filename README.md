@@ -224,7 +224,8 @@ Every repository aims to include:
 
 💼 **LinkedIn**
 
-linkedin.com/in/mohammed-abdo7531
+www.linkedin.com/in/mohamed-abdo-24b078319
+
 
 🐙 **GitHub**
 
